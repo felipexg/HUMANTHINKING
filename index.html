@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humanthinking Growth App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F9F9F9; /* ht-bg */
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'ht-primary': '#AECDEB',      // Pastel Blue - Actions, Accents
+              'ht-primary-dark': '#8FBFE0', // Darker Blue for hover states
+              'ht-primary-content': '#1e293b', // Text on primary
+              'ht-secondary': '#FFC0CB',    // Pastel Salmon - Containers, Recognition
+              'ht-secondary-light': '#FFF0F3', // Lighter Salmon for large backgrounds
+              'ht-secondary-dark': '#FF9EAE',  // Darker Salmon for borders/text
+              'ht-bg': '#F9F9F9',
+              'ht-success-light': '#dcfce7', // Soft Green
+              'ht-success-text': '#166534',
+              'ht-alert-light': '#fee2e2',   // Soft Red
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
